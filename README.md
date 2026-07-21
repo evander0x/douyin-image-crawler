@@ -6,7 +6,7 @@
 
 ```bash
 # 1. 克隆项目
-git clone <repo-url>
+git clone https://github.com/evander0x/douyin-image-crawler.git
 cd douyin-image-crawler
 
 # 2. 一键安装
@@ -38,6 +38,7 @@ echo "你的cookie" > .cookie.txt
 douyin-image-crawler/
 ├── download.sh    # 下载脚本
 ├── setup.sh       # 一键安装脚本
+├── README.md
 ├── .gitignore
 └── LICENSE
 ```
